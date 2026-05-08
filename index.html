@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ravilla Vishnu Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #0f172a, #1e293b, #334155);
+      color: white;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    header h1 {
+      font-size: 55px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: #cbd5e1;
+      font-size: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 28px;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 38px;
+      margin-bottom: 40px;
+    }
+
+    .about, .skills, .education, .internship {
+      background: rgba(255,255,255,0.05);
+      padding: 30px;
+      border-radius: 15px;
+      margin-bottom: 30px;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .skill {
+      background: rgba(37,99,235,0.2);
+      border: 1px solid #3b82f6;
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .project-card {
+      background: rgba(255,255,255,0.05);
+      padding: 25px;
+      border-radius: 15px;
+      transition: 0.3s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      background: rgba(255,255,255,0.08);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #93c5fd;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      color: white;
+    }
+
+    @media(max-width:768px){
+      header h1 {
+        font-size: 40px;
+      }
+
+      h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ravilla Vishnu</h1>
+    <p>Python Developer | Web Developer | IT Student</p>
+    <a href="mailto:ravillavishnu2569@gmail.com" class="btn">Contact Me</a>
+  </header>
+
+  <section>
+    <div class="about">
+      <h2>About Me</h2>
+      <p>
+        I am currently pursuing B.Tech in Information Technology at QIS College of Engineering and Technology.
+        I am passionate about Python programming, web development, and creating innovative software solutions.
+      </p>
+    </div>
+
+    <div class="skills">
+      <h2>Skills</h2>
+      <div class="skills-list">
+        <div class="skill">Python</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">MySQL</div>
+        <div class="skill">Flask</div>
+        <div class="skill">OpenCV</div>
+        <div class="skill">DSA Basics</div>
+      </div>
+    </div>
+
+    <div class="education">
+      <h2>Education</h2>
+      <p><strong>B.Tech IT</strong> - QIS College of Engineering and Technology (2022 - 2026) | CGPA: 7.57</p>
+      <br>
+      <p><strong>Intermediate MPC</strong> - Narayana Junior College (2020 - 2022) | 70%</p>
+      <br>
+      <p><strong>SSC</strong> - Narayana English Medium High School (2019 - 2020) | 100%</p>
+    </div>
+
+    <div class="internship">
+      <h2>Internship</h2>
+      <p><strong>Web Full Stack Developer Virtual Internship</strong></p>
+      <p>Edu Skills (Remote)</p>
+      <p>Apr 2025 – Jun 2025</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>Face Recognition Based Home Security System</h3>
+        <br>
+        <p>
+          Developed a secure home automation system using Python and OpenCV to recognize and authenticate faces.
+          Integrated alert notifications for unknown persons.
+        </p>
+      </div>
+
+      <div class="project-card">
+        <h3>Real-Time Chat Application</h3>
+        <br>
+        <p>
+          Built a full-stack chat application using Python, Flask, and JavaScript with authentication,
+          database integration, and real-time messaging.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Ravilla Vishnu. All Rights Reserved.</p>
+    <br>
+    <a href="mailto:ravillavishnu2569@gmail.com">Email</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">GitHub</a>
+  </footer>
+
+</body>
+</html>
